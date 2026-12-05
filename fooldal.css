@@ -122,7 +122,9 @@ a:focus-visible,
   width: 100%; height: 100%; object-fit: cover;
 }
 
-.fodraszok .emberek { text-align: center; }
+.fodraszok .emberek {
+  text-align: center;
+}
 .fodraszok .foto {
   width: 100%;
   max-width: 300px;
@@ -133,11 +135,29 @@ a:focus-visible,
   box-shadow: 0 10px 28px rgba(30, 42, 58, .35);
   transition: transform .3s ease, box-shadow .3s ease;
 }
+
 .fodraszok .foto:hover,
-.fodraszok .foto:focus-visible {
+.fodraszok .foto:focus-visible{
   transform: scale(1.12);
   box-shadow: 0 16px 38px rgba(30, 42, 58, .45);
 }
-@media (prefers-reduced-motion: reduce) {
-  .fodraszok .foto { transition: none; }
+
+.emberek h3{
+  font-size: 1.5rem; margin-bottom: .25rem;
+}
+
+.emberek h3 a{
+  color: rgb(39, 34, 31); text-decoration: none;
+}
+
+.emberek h3 a:hover {
+  color: darkgoldenrod; text-decoration: underline;
+}
+
+.emberek .name {
+  color: rgb(39, 34, 31); margin-bottom: .5rem;
+}
+
+.contact li {
+  padding: .1rem 0;
 }
