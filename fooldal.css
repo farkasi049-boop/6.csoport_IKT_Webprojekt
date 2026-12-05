@@ -176,6 +176,7 @@ footer {
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
+  border: 8px solid darkgoldenrod;
 }
 
 .ref-fel {
