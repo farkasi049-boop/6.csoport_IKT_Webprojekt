@@ -89,10 +89,10 @@ a:focus-visible,
   object-fit: cover;
 }
 
-.borbely-kep{
+.profil-kep{
     width:100%; 
     max-width: 350px;
-    border: 8px solid darkgoldenrod;
+    border: 5px solid darkgoldenrod;
 }
 
 .ár-lista{
@@ -176,7 +176,7 @@ footer {
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  border: 8px solid darkgoldenrod;
+  border: 5px solid darkgoldenrod;
 }
 
 .ref-fel {
