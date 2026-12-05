@@ -81,3 +81,17 @@ a:focus-visible,
   width: 100%; height: 100%;
   object-fit: cover;
 }
+
+.borbely{
+    width: 100%; 
+    max-width: 350px;
+}
+
+.ár-lista {
+  border-bottom: 1px dashed black;
+  padding-bottom: 1rem;
+}
+
+.ár {
+  color: darkgoldenrod; font-weight: 700;
+}
