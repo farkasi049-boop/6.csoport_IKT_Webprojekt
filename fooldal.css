@@ -11,7 +11,7 @@ h1, h2, h3, .navbar-brand{
 }
 
 a {
-  color: rgb(163, 5, 65);
+  color: darkgoldenrod;
 }
 
 a:hover {
@@ -21,7 +21,7 @@ a:hover {
 a:focus-visible,
 .btn:focus-visible,
 .navbar-toggler:focus-visible {
-  outline: 3px solid gold;
+  outline: 3px solid darkgoldenrod;
   outline-offset: 3px;
 }
 
@@ -98,6 +98,7 @@ a:focus-visible,
 }
 
 .ár {
+  color: darkgoldenrod; font-weight: 700;
   color: darkgoldenrod;
   font-weight: 700;
 }
@@ -124,4 +125,47 @@ a:focus-visible,
 
 .foto img{
   width: 100%; height: 100%; object-fit: cover;
+}
+
+.fodraszok .emberek {
+  text-align: center;
+}
+.fodraszok .foto {
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto 1.5rem;
+  border-radius: 50%;
+  border: 5px solid darkgoldenrod;
+  box-shadow: 0 10px 28px rgba(30, 42, 58, .35);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.fodraszok .foto:hover,
+.fodraszok .foto:focus-visible{
+  transform: scale(1.12);
+  box-shadow: 0 16px 38px rgba(30, 42, 58, .45);
+}
+
+.emberek h3{
+  font-size: 1.5rem; margin-bottom: .25rem;
+}
+
+.emberek h3 a{
+  color: rgb(39, 34, 31); text-decoration: none;
+}
+
+.emberek h3 a:hover {
+  color: darkgoldenrod; text-decoration: underline;
+}
+
+.emberek .név {
+  color: rgb(39, 34, 31); margin-bottom: .5rem;
+}
+
+footer {
+  background: rgb(39, 34, 31);
+  color: white;
+  padding: 2.5rem 0;
+  font-size: 0.9rem;
 }
