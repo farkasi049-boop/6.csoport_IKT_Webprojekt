@@ -171,3 +171,13 @@ footer {
   padding: 2.5rem 0;
   font-size: 0.9rem;
 }
+
+.ref-kep {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.ref-fel {
+  object-position: center 75%;
+}
