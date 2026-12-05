@@ -1,0 +1,37 @@
+body {
+  font-family: "Work Sans", system-ui, sans-serif;
+  color: rgb(39, 34, 31);
+  line-height: 1.65;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+a { color: darkpink;
+}
+a:hover { color: rgb(39, 34, 31)
+}
+
+a:focus-visible,
+.btn:focus-visible,
+.navbar-toggler:focus-visible {
+  outline: 3px solid gold;
+  outline-offset: 3px;
+}
+
+.site-nav { background: rgb(39, 34, 31); 
+}
+.site-nav .navbar-brand { color: #fff; font-size: 1.4rem; 
+}
+.site-nav .nav-link { color: #d5dae2; 
+}
+.site-nav .nav-link:hover,
+.site-nav .nav-link.active { color: #fff; 
+}
+.site-nav .navbar-toggler { border-color: #7f8aa0; 
+}
+.site-nav .navbar-toggler-icon { filter: invert(1); 
+}
