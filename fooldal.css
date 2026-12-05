@@ -88,9 +88,10 @@ a:focus-visible,
   object-fit: cover;
 }
 
-.borbely{
-    width:80%; 
-    max-width: 250px;
+.borbely-kep{
+    width:100%; 
+    max-width: 350px;
+    border: 8px solid darkgoldenrod;
 }
 
 .ár-lista{
